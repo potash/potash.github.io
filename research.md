@@ -5,6 +5,13 @@ weight: 2
 ---
 ## Environmental Monitoring
 <p class="paper" markdown="1">
+    [A Reality Check for Digital Soil Mapping: The Signal and Noise of Soil Organic Carbon Change]({{site.baseurl}}/assets/pdf/dsm_poster.pdf)<br/>
+    **E Potash**, B Dube, R Trangucci, K Guan<br/>
+    *In progress.*
+    ([AGU 2026 poster]({{site.baseurl}}/assets/pdf/dsm_poster.pdf))
+</p>
+
+<p class="paper" markdown="1">
     [Transfer and Uncertainty for Soil Spectroscopy: A Parsimonious Approach Using Bayesian Mixed Models and Soil Surveys]({{site.baseurl}}/assets/pdf/spectroscopy.pdf)<br/>
     **E Potash**, C Partida, J Safanelli, E Forbes, A Polussa, T Runge, M Sheffer, J Sanderman<br/>
     *European Journal of Soil Science*, 2026.
